@@ -16,3 +16,6 @@ Version control helps prevent loss of work and makes teamwork easier.
 
 ## Additional Git benefits
 Git also helps in tracking project history and managing collaboration efficiently.
+
+## Git Workflow explanation
+This repository demonstrates basic Git workflow including branching and merging.
